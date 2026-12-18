@@ -1,4 +1,4 @@
-FROM hadolint/hadolint:v2.15.1-alpine AS dockerfile-lint
+FROM hadolint/hadolint:v2.16.1-alpine AS dockerfile-lint
 FROM mvdan/shfmt:v3.14.1 AS shfmt
 FROM hashicorp/terraform:1.17.3 AS terraform
 
