@@ -1,4 +1,4 @@
-FROM gcr.io/google.com/cloudsdktool/google-cloud-cli:596.0.1
+FROM gcr.io/google.com/cloudsdktool/google-cloud-cli:596.0.2
 
 WORKDIR "/"
 COPY container-images/gcloud-sdk/requirements.txt requirements.txt
