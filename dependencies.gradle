@@ -1,6 +1,6 @@
 ext {
   assertjVersion = '3.27.7'
-  ioQuarkusVersion = '4.0.2'
+  ioQuarkusVersion = '4.0.2.1'
   orgTestcontainersVersion = '2.0.5'
   spotlessVersion = '8.12.0'
 }
